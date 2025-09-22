@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI</title>
+    
+    <!-- bootstrap css -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- stylesheet -->
+    <link rel="stylesheet" href="./style.css">
+    <!-- favicon -->
+    <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/10481/10481308.png">
+</head>
+
+<body>
+    <div class="container border border-dark mt-5 rounded shadow w-75 text-center">
+        <div class="nav rounded">
+            <img class="ms-2" src="" alt="machine">
+            <span class="fs-1 mt-3 ms-3">BMI Calculator <br><span class="fs-3 mb-2">Body Mass Index</span></span>
+        </div>
+        <div class="row">
+            <div class="col-lg-4 col-sm-12 col-md-12 mt-5" style="position: relative;">
+                <img src="./img1.jpg" alt="arc" height="250px" width="100%">
+                <img src="./img3-removebg-preview.png" alt="arrow" id="arrow"
+                    style="position: absolute; height: 119px; left: 135px; margin: auto; top: 152px; width: 108px; transform: rotate(-129deg);">
+                <p class="fw-bold text-secondary my-2">Healthy BMI range:<br>18.5 kg/m2 - 25 kg/m2</p>
+            </div>
+            <div class="col-md-3 col-xs col text-start ms-2 fs-4">
+                <div class="mt-4 p-3">
+                    <label for="" class="ms-2">GENDER</label><br>
+
+                    <input type="radio" id="male" name="Gender">
+                    <label for="male">male</label>
+                    <input type="radio" id="female" name="Gender">
+                    <label for="female">female</label><br>
+                </div>
+                <div class="mt-4 p-3 fs-4">
+                    <label for="">Age <span class="text-center fs-5">(2yrs and above)</span></label>
+                    <input id="age" type="text" class="form-control me-2 mt-2" placeholder="YOUR AGE IN Yrs">
+                </div>
+            </div>
+            <div class="col-md-4 col-sm-12 text-start ms-2 fs-4 g-2">
+                <div class="mt-4 p-3 fs-4">
+                    <label for="">Weight</label>
+                    <input id="weight" type="text" class="form-control me-2 mt-2" placeholder="Your weight in Kgs">
+                </div>
+                <div class="mt-4 p-3 fs-4">
+                    <label for="">Height</label>
+                    <input id="height" type="text" class="form-control me-2 mt-2" placeholder="Your height in cms">
+                </div>
+
+                <button onclick="calculateBMI()" type="button"> Calculate</button>
+                <button onclick="allclear()" type="button" class="ms-3 btn btn-dark px-5"> Reset</button>
+            </div>
+        </div>
+        <div id="note" class="row mb-5">
+            <h3 class="text-danger fw-bold">YOUR BMI IS</h3>
+            <div id="result"></div>
+        </div>
+    </div>
+
+</body>
+<script src="./script.js"></script>
+
+</html>
